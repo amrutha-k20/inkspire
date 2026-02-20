@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Send, Settings, Book, Sparkles, Image as ImageIcon, Type, User } from 'lucide-react';
+import { Send, Settings, Sparkles, Image as ImageIcon, Type, User } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import { Button } from '../components/ui/Button';
 import { motion } from 'framer-motion';

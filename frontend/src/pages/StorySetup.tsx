@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { Wand2, Settings, Brain, Sparkles, BookOpen, Palette } from 'lucide-react';
+import { Settings, Brain, Sparkles } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { Select } from '../components/ui/Select';
 import { StoryConfig } from '../types';
@@ -24,9 +24,9 @@ const StorySetup: React.FC = () => {
     });
 
     const [prompt, setPrompt] = useState('');
-    const [storyTitle, setStoryTitle] = useState('');
-    const [characterName, setCharacterName] = useState('');
-    const [setting, setSetting] = useState('');
+    const [storyTitle] = useState('');
+    const [characterName] = useState('');
+    const [setting] = useState('');
 
     const handleStart = async () => {
         setIsLoading(true);

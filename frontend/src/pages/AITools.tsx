@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowLeft, Image, FileText, Upload, Download, Sparkles, Wand2 } from 'lucide-react';
+import { ArrowLeft, FileText, Upload, Download, Sparkles, Wand2 } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { Input } from '../components/ui/Input';
 import { motion } from 'framer-motion';

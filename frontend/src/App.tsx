@@ -7,7 +7,6 @@ import StoryEditor from './pages/StoryEditor';
 import Login from './pages/Login';
 import Signup from './pages/Signup';
 import Profile from './pages/Profile';
-import AITools from './pages/AITools';
 import AdminDashboard from './pages/AdminDashboard';
 
 function App() {
